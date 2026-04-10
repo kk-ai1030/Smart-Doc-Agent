@@ -25,27 +25,29 @@
 -   **前端**: Streamlit
 
 ## 📂 项目结构
+
 ```text
-D:\agent\
-├── .venv/               # Python 虚拟环境
-└── agent/               # 项目核心目录 (代码所在处)
-    ├── app.py           # 主程序逻辑
-    ├── .env             # 环境变量 (API Key，不上传)
-    ├── .gitignore       # Git 忽略配置
-    ├── requirements.txt # 项目依赖清单
-    ├── README.md        # 项目说明文档
-    └── .idea/           # PyCharm 配置文件
+.
+├── app.py              # 主程序逻辑 
+├── .env                # 环境变量 
+├── .gitignore          # Git 忽略配置 
+├── requirements.txt    # 项目依赖清单
+├── README.md           # 项目说明文档
+├── my_db/              # 本地向量数据库存储目录 (自动生成)
+
 ```
+
 
 ## 🚀 快速开始
 
 ### 1. 克隆仓库
 ```bash
-git clone https://github.com/你的用户名/你的仓库名.git
+git clone https://github.com/kk-ai1030/Smart-Doc-Agent
+cd Smart-Doc-Agent
 ```
 
 ### 2. 进入项目核心目录
-**注意：核心代码位于 `agent` 文件夹内。**
+
 ```bash
 cd agent
 ```
