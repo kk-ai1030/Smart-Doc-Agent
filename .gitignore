@@ -1,0 +1,8 @@
+.env
+my_db/
+qwen_db/
+__pycache__/
+.venv/
+cache/
+*.pyc
+.idea
