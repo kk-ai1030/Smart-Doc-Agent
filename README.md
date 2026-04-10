@@ -46,25 +46,22 @@ git clone https://github.com/kk-ai1030/Smart-Doc-Agent
 cd Smart-Doc-Agent
 ```
 
-### 2. 进入项目核心目录
 
-```bash
-cd agent
-```
 
-### 3. 安装依赖
+
+### 2. 安装依赖
 建议使用 Python 3.10 环境：
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. 配置环境变量
+### 3. 配置环境变量
 在 `agent/` 目录下创建 `.env` 文件，填入你的阿里云 API Key：
 ```env
 DASHSCOPE_API_KEY=你的真实Key
 ```
 
-### 5. 启动应用
+### 4. 启动应用
 ```bash
 streamlit run app.py
 ```
